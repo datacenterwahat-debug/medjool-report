@@ -1,11 +1,11 @@
 {
-  "lastUpdate": "Dec 2, 2026",
+  "lastUpdate": "Dec 3, 2026",
   "gradesLastUpdate": "Oct 13, 2026",
-  "totalActual": 5132.37,
+  "totalActual": 5135.75,
   "totalTarget": 4065.02,
   "station": 1157.41,
   "inedible": 0,
-  "rawStock": 89.02,
+  "rawStock": 93.3,
   "daily": {
     "labels": [
       "28/8",
@@ -104,7 +104,8 @@
       "29/11",
       "30/11",
       "1/12",
-      "2/12"
+      "2/12",
+      "3/12"
     ],
     "values": [
       2.86,
@@ -203,7 +204,8 @@
       0.85,
       0.27,
       0.36,
-      0.73
+      0.73,
+      3.38
     ]
   },
   "sectors": {
@@ -225,15 +227,15 @@
       "M22"
     ],
     "actual": [
-      433.77,
+      434.43,
       211.3,
       465.27,
       174.93,
       171.83,
       339.1,
-      588.32,
-      548.88,
-      463.93,
+      588.57,
+      549.02,
+      466.24,
       310.55,
       793.16,
       324.53,
@@ -269,7 +271,7 @@
   },
   "sectorDetails": {
     "M27": {
-      "actual": 433.77,
+      "actual": 434.43,
       "target": 397.87,
       "inedible": 0,
       "daily": {
@@ -299,7 +301,8 @@
           "28",
           "29",
           "30",
-          "31"
+          "31",
+          "3"
         ],
         "values": [
           0.38,
@@ -327,7 +330,8 @@
           21.38,
           36.19,
           21.02,
-          2.14
+          2.14,
+          0.67
         ]
       }
     },
@@ -601,7 +605,7 @@
       }
     },
     "M28": {
-      "actual": 588.32,
+      "actual": 588.57,
       "target": 403.89,
       "inedible": 0,
       "daily": {
@@ -633,7 +637,8 @@
           "29",
           "30",
           "1",
-          "2"
+          "2",
+          "3"
         ],
         "values": [
           2.06,
@@ -663,12 +668,13 @@
           0.23,
           0.27,
           0.11,
-          0.1
+          0.1,
+          0.25
         ]
       }
     },
     "M01": {
-      "actual": 548.88,
+      "actual": 549.02,
       "target": 400.5,
       "inedible": 0,
       "daily": {
@@ -693,7 +699,8 @@
           "10",
           "11",
           "1",
-          "2"
+          "2",
+          "3"
         ],
         "values": [
           0.41,
@@ -716,12 +723,13 @@
           5.98,
           6.63,
           0.1,
-          0.16
+          0.16,
+          0.15
         ]
       }
     },
     "M25": {
-      "actual": 463.93,
+      "actual": 466.24,
       "target": 381.99,
       "inedible": 0,
       "daily": {
@@ -747,7 +755,8 @@
           "14",
           "29",
           "1",
-          "2"
+          "2",
+          "3"
         ],
         "values": [
           0.24,
@@ -771,7 +780,8 @@
           0.15,
           0.62,
           0.15,
-          0.46
+          0.46,
+          2.31
         ]
       }
     },
@@ -1147,8 +1157,8 @@
         "Rutab": 23.0602,
         "Dry": 6.658,
         "Under Processing": 6.9576,
-        "Compost Waste": 12.3746,
-        "Production Waste": 25.6004,
+        "Compost Waste": 14.7482,
+        "Production Waste": 23.5704,
         "Hashaf": 0.9546
       },
       "M03": {
@@ -1160,8 +1170,8 @@
         "Rutab": 35.5249,
         "Dry": 7.9224,
         "Under Processing": 0.9623,
-        "Compost Waste": 15.0802,
-        "Production Waste": 18.0007,
+        "Compost Waste": 16.3816,
+        "Production Waste": 15.3793,
         "Hashaf": 6.1359
       },
       "M06": {
@@ -1199,8 +1209,8 @@
         "Rutab": 6.1338,
         "Dry": 2.0657,
         "Under Processing": 1.7351,
-        "Compost Waste": 6.5816,
-        "Production Waste": 11.0008,
+        "Compost Waste": 8.0016,
+        "Production Waste": 9.5808,
         "Hashaf": 0.4263
       },
       "M24": {
@@ -1225,8 +1235,8 @@
         "Rutab": 13.2016,
         "Dry": 4.954,
         "Under Processing": 0,
-        "Compost Waste": 4.1943,
-        "Production Waste": 2.633,
+        "Compost Waste": 4.8933,
+        "Production Waste": 1.934,
         "Hashaf": 1.866
       },
       "M26": {
@@ -1251,8 +1261,8 @@
         "Rutab": 14.7505,
         "Dry": 8.2539,
         "Under Processing": 0.2427,
-        "Compost Waste": 5.9675,
-        "Production Waste": 2.352,
+        "Compost Waste": 6.8605,
+        "Production Waste": 1.579,
         "Hashaf": 2.4329
       },
       "M28": {
@@ -1264,8 +1274,8 @@
         "Rutab": 19.5312,
         "Dry": 6.9955,
         "Under Processing": 1.648,
-        "Compost Waste": 8.8781,
-        "Production Waste": 10.0008,
+        "Compost Waste": 10.6891,
+        "Production Waste": 8.1898,
         "Hashaf": 3.8072
       },
       "M29": {
@@ -1277,8 +1287,8 @@
         "Rutab": 12.4091,
         "Dry": 6.3417,
         "Under Processing": 0.5221,
-        "Compost Waste": 6.0437,
-        "Production Waste": 5.8868,
+        "Compost Waste": 7.7887,
+        "Production Waste": 4.1418,
         "Hashaf": 0.8869
       },
       "M30": {
@@ -1290,8 +1300,8 @@
         "Rutab": 23.5797,
         "Dry": 7.5384,
         "Under Processing": 0.5918,
-        "Compost Waste": 5.7189,
-        "Production Waste": 5.4359,
+        "Compost Waste": 6.6639,
+        "Production Waste": 4.4425,
         "Hashaf": 2.1332
       },
       "M31": {
@@ -1316,8 +1326,8 @@
         "Rutab": 9.3266,
         "Dry": 6.5051,
         "Under Processing": 3.1492,
-        "Compost Waste": 3.9308,
-        "Production Waste": 15.6602,
+        "Compost Waste": 5.5908,
+        "Production Waste": 14.0002,
         "Hashaf": 2.7117
       },
       "M33": {
@@ -1329,8 +1339,8 @@
         "Rutab": 6.487,
         "Dry": 2.1871,
         "Under Processing": 0,
-        "Compost Waste": 3.819,
-        "Production Waste": 2.4108,
+        "Compost Waste": 4.299,
+        "Production Waste": 1.9308,
         "Hashaf": 1.1712
       }
     },
@@ -1343,8 +1353,8 @@
       "Rutab": 195.5395,
       "Dry": 68.698,
       "Under Processing": 20.54,
-      "Compost Waste": 86.8351,
-      "Production Waste": 104.5154,
+      "Compost Waste": 100.1631,
+      "Production Waste": 90.2826,
       "Hashaf": 26.715
     },
     "order": [
@@ -2387,6 +2397,17 @@
         "M25": 0.46,
         "M01": 0.16,
         "M28": 0.1
+      },
+      "inedibleBySector": {}
+    },
+    "2026-12-03": {
+      "medjool": 3.38,
+      "inedible": 0,
+      "bySector": {
+        "M25": 2.31,
+        "M27": 0.67,
+        "M01": 0.15,
+        "M28": 0.25
       },
       "inedibleBySector": {}
     }
