@@ -1,11 +1,11 @@
 {
-  "lastUpdate": "Dec 12, 2026",
+  "lastUpdate": "Dec 14, 2026",
   "gradesLastUpdate": "Oct 13, 2026",
-  "totalActual": 5168.13,
+  "totalActual": 5172.52,
   "totalTarget": 4065.02,
   "station": 1157.41,
   "inedible": 0,
-  "rawStock": 98.17,
+  "rawStock": 45.91,
   "daily": {
     "labels": [
       "28/8",
@@ -114,7 +114,9 @@
       "9/12",
       "10/12",
       "11/12",
-      "12/12"
+      "12/12",
+      "13/12",
+      "14/12"
     ],
     "values": [
       2.86,
@@ -223,7 +225,9 @@
       3.16,
       2.72,
       2.73,
-      3.79
+      3.79,
+      3.57,
+      0.82
     ]
   },
   "sectors": {
@@ -247,12 +251,12 @@
     "actual": [
       447.59,
       211.3,
-      475.65,
+      478.78,
       174.93,
-      171.83,
+      172.21,
       339.1,
       589.48,
-      550.89,
+      551.78,
       472.31,
       310.55,
       793.16,
@@ -415,7 +419,7 @@
       }
     },
     "M30": {
-      "actual": 475.65,
+      "actual": 478.78,
       "target": 393.15,
       "inedible": 0,
       "daily": {
@@ -454,7 +458,8 @@
           "9",
           "10",
           "11",
-          "12"
+          "12",
+          "13"
         ],
         "values": [
           0.35,
@@ -491,7 +496,8 @@
           1.03,
           1.82,
           2.47,
-          3.43
+          3.43,
+          3.13
         ]
       }
     },
@@ -549,7 +555,7 @@
       }
     },
     "M06": {
-      "actual": 171.83,
+      "actual": 172.21,
       "target": 121.27,
       "inedible": 0,
       "daily": {
@@ -570,7 +576,8 @@
           "12",
           "13",
           "14",
-          "17"
+          "17",
+          "14"
         ],
         "values": [
           0.64,
@@ -589,7 +596,8 @@
           10.28,
           38.86,
           9.91,
-          0.04
+          0.04,
+          0.37
         ]
       }
     },
@@ -724,7 +732,7 @@
       }
     },
     "M01": {
-      "actual": 550.89,
+      "actual": 551.78,
       "target": 400.5,
       "inedible": 0,
       "daily": {
@@ -759,7 +767,9 @@
           "9",
           "10",
           "11",
-          "12"
+          "12",
+          "13",
+          "14"
         ],
         "values": [
           0.41,
@@ -792,7 +802,9 @@
           0.09,
           0.37,
           0.26,
-          0.36
+          0.36,
+          0.45,
+          0.45
         ]
       }
     },
@@ -1223,29 +1235,29 @@
   "finalGrades": {
     "bySector": {
       "M01": {
-        "Grade 1": 183.3457,
-        "Grade 2": 71.7692,
+        "Grade 1": 186.0969,
+        "Grade 2": 71.8978,
         "Grade 3": 50.218,
-        "Grade 4": 172.4829,
+        "Grade 4": 172.9799,
         "Golden Crown": 2.5909,
         "Rutab": 24.2799,
         "Dry": 7.4834,
         "Under Processing": 7.9096,
         "Compost Waste": 20.7396,
-        "Production Waste": 17.579,
+        "Production Waste": 8.751,
         "Hashaf": 0.9546
       },
       "M03": {
         "Grade 1": 124.2126,
-        "Grade 2": 86.3736,
-        "Grade 3": 79.2559,
-        "Grade 4": 393.5414,
+        "Grade 2": 87.1784,
+        "Grade 3": 80.7627,
+        "Grade 4": 402.1182,
         "Golden Crown": 2.7701,
         "Rutab": 35.5249,
         "Dry": 7.9224,
         "Under Processing": 0.9623,
         "Compost Waste": 16.3816,
-        "Production Waste": 15.3793,
+        "Production Waste": 29.3935,
         "Hashaf": 6.1359
       },
       "M06": {
@@ -1271,7 +1283,7 @@
         "Dry": 0.7677,
         "Under Processing": 1.2731,
         "Compost Waste": 2.9098,
-        "Production Waste": 2.6006,
+        "Production Waste": 2.8302,
         "Hashaf": 0.9178
       },
       "M22": {
@@ -1284,14 +1296,14 @@
         "Dry": 2.0657,
         "Under Processing": 1.7351,
         "Compost Waste": 8.0016,
-        "Production Waste": 9.5808,
+        "Production Waste": 1.6474,
         "Hashaf": 0.4263
       },
       "M24": {
-        "Grade 1": 15.929,
-        "Grade 2": 6.5006,
-        "Grade 3": 7.2575,
-        "Grade 4": 18.6298,
+        "Grade 1": 16.0526,
+        "Grade 2": 6.5478,
+        "Grade 3": 7.3145,
+        "Grade 4": 18.9986,
         "Golden Crown": 1.4774,
         "Rutab": 2.7119,
         "Dry": 1.8644,
@@ -1301,10 +1313,10 @@
         "Hashaf": 0
       },
       "M25": {
-        "Grade 1": 108.1966,
-        "Grade 2": 61.7379,
-        "Grade 3": 52.0991,
-        "Grade 4": 205.841,
+        "Grade 1": 110.074,
+        "Grade 2": 62.8317,
+        "Grade 3": 52.8061,
+        "Grade 4": 211.116,
         "Golden Crown": 2.3335,
         "Rutab": 13.3282,
         "Dry": 4.954,
@@ -1327,29 +1339,29 @@
         "Hashaf": 2.2482
       },
       "M27": {
-        "Grade 1": 122.3827,
-        "Grade 2": 54.1144,
-        "Grade 3": 50.0597,
-        "Grade 4": 166.1084,
+        "Grade 1": 125.0101,
+        "Grade 2": 54.4452,
+        "Grade 3": 51.3917,
+        "Grade 4": 172.7586,
         "Golden Crown": 6.9694,
         "Rutab": 14.7505,
         "Dry": 8.2539,
         "Under Processing": 0.2427,
         "Compost Waste": 6.8605,
-        "Production Waste": 1.579,
+        "Production Waste": 2.7034,
         "Hashaf": 2.4329
       },
       "M28": {
-        "Grade 1": 118.5024,
-        "Grade 2": 67.5561,
-        "Grade 3": 52.8694,
-        "Grade 4": 292.4026,
+        "Grade 1": 119.2484,
+        "Grade 2": 67.7487,
+        "Grade 3": 53.4184,
+        "Grade 4": 293.5492,
         "Golden Crown": 2.6061,
         "Rutab": 18.3115,
-        "Dry": 6.6259,
+        "Dry": 6.7135,
         "Under Processing": 1.648,
         "Compost Waste": 10.6891,
-        "Production Waste": 8.1898,
+        "Production Waste": 8.9208,
         "Hashaf": 3.8072
       },
       "M29": {
@@ -1362,20 +1374,20 @@
         "Dry": 6.3417,
         "Under Processing": 0.5221,
         "Compost Waste": 7.7887,
-        "Production Waste": 4.1418,
+        "Production Waste": 12.0752,
         "Hashaf": 0.8869
       },
       "M30": {
-        "Grade 1": 116.4661,
+        "Grade 1": 118.7011,
         "Grade 2": 53.759,
-        "Grade 3": 62.9201,
-        "Grade 4": 195.93,
+        "Grade 3": 63.3287,
+        "Grade 4": 201.216,
         "Golden Crown": 2.3589,
-        "Rutab": 23.5797,
+        "Rutab": 23.6963,
         "Dry": 7.5384,
         "Under Processing": 0.5918,
         "Compost Waste": 6.6639,
-        "Production Waste": 4.4425,
+        "Production Waste": 6.3869,
         "Hashaf": 2.1332
       },
       "M31": {
@@ -1401,7 +1413,7 @@
         "Dry": 6.5051,
         "Under Processing": 3.1492,
         "Compost Waste": 9.9368,
-        "Production Waste": 9.6542,
+        "Production Waste": 10.1688,
         "Hashaf": 2.7117
       },
       "M33": {
@@ -1414,21 +1426,21 @@
         "Dry": 2.1871,
         "Under Processing": 0,
         "Compost Waste": 4.299,
-        "Production Waste": 1.9308,
+        "Production Waste": 3.3246,
         "Hashaf": 1.1712
       }
     },
     "totals": {
-      "Grade 1": 1270.9044,
-      "Grade 2": 599.753,
-      "Grade 3": 549.9931,
-      "Grade 4": 2099.3387,
+      "Grade 1": 1281.265,
+      "Grade 2": 602.3508,
+      "Grade 3": 554.5535,
+      "Grade 4": 2127.1391,
       "Golden Crown": 47.6273,
-      "Rutab": 195.7946,
-      "Dry": 68.8465,
+      "Rutab": 195.9112,
+      "Dry": 68.9341,
       "Under Processing": 20.54,
       "Compost Waste": 110.5005,
-      "Production Waste": 79.9452,
+      "Production Waste": 91.0692,
       "Hashaf": 26.715
     },
     "order": [
@@ -2573,6 +2585,24 @@
       "bySector": {
         "M30": 3.43,
         "M01": 0.36
+      },
+      "inedibleBySector": {}
+    },
+    "2026-12-13": {
+      "medjool": 3.57,
+      "inedible": 0,
+      "bySector": {
+        "M30": 3.13,
+        "M01": 0.45
+      },
+      "inedibleBySector": {}
+    },
+    "2026-12-14": {
+      "medjool": 0.82,
+      "inedible": 0,
+      "bySector": {
+        "M06": 0.37,
+        "M01": 0.45
       },
       "inedibleBySector": {}
     }
