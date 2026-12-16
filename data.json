@@ -5,7 +5,7 @@
   "totalTarget": 4065.02,
   "station": 1157.41,
   "inedible": 0,
-  "rawStock": 46.77,
+  "rawStock": 32.12,
   "daily": {
     "labels": [
       "28/8",
@@ -1250,7 +1250,7 @@
         "Dry": 7.4834,
         "Under Processing": 7.9096,
         "Compost Waste": 20.7396,
-        "Production Waste": 8.751,
+        "Production Waste": 9.2944,
         "Hashaf": 0.9546
       },
       "M03": {
@@ -1263,7 +1263,7 @@
         "Dry": 7.9224,
         "Under Processing": 0.9623,
         "Compost Waste": 16.3816,
-        "Production Waste": 29.3935,
+        "Production Waste": 29.4943,
         "Hashaf": 6.1359
       },
       "M06": {
@@ -1289,7 +1289,7 @@
         "Dry": 0.7677,
         "Under Processing": 1.2731,
         "Compost Waste": 2.9098,
-        "Production Waste": 2.8302,
+        "Production Waste": 3.1642,
         "Hashaf": 0.9178
       },
       "M22": {
@@ -1319,16 +1319,16 @@
         "Hashaf": 0
       },
       "M25": {
-        "Grade 1": 110.074,
-        "Grade 2": 62.8317,
-        "Grade 3": 52.8061,
-        "Grade 4": 211.116,
+        "Grade 1": 111.0926,
+        "Grade 2": 63.2807,
+        "Grade 3": 53.0613,
+        "Grade 4": 214.761,
         "Golden Crown": 2.3335,
         "Rutab": 13.3282,
         "Dry": 4.954,
         "Under Processing": 0,
         "Compost Waste": 4.8933,
-        "Production Waste": 1.934,
+        "Production Waste": 2.5264,
         "Hashaf": 1.866
       },
       "M26": {
@@ -1354,7 +1354,7 @@
         "Dry": 8.2539,
         "Under Processing": 0.2427,
         "Compost Waste": 6.8605,
-        "Production Waste": 2.7034,
+        "Production Waste": 3.4686,
         "Hashaf": 2.4329
       },
       "M28": {
@@ -1367,7 +1367,7 @@
         "Dry": 6.7135,
         "Under Processing": 1.648,
         "Compost Waste": 10.6891,
-        "Production Waste": 8.9208,
+        "Production Waste": 9.0046,
         "Hashaf": 3.8072
       },
       "M29": {
@@ -1410,16 +1410,16 @@
         "Hashaf": 0
       },
       "M32": {
-        "Grade 1": 70.9948,
-        "Grade 2": 26.7993,
-        "Grade 3": 42.7244,
-        "Grade 4": 161.4686,
+        "Grade 1": 72.515,
+        "Grade 2": 27.4575,
+        "Grade 3": 43.2174,
+        "Grade 4": 165.28,
         "Golden Crown": 0.6642,
         "Rutab": 10.0382,
         "Dry": 6.5051,
         "Under Processing": 3.1492,
         "Compost Waste": 9.9368,
-        "Production Waste": 10.1688,
+        "Production Waste": 10.5536,
         "Hashaf": 2.7117
       },
       "M33": {
@@ -1437,16 +1437,16 @@
       }
     },
     "totals": {
-      "Grade 1": 1281.265,
-      "Grade 2": 602.3508,
-      "Grade 3": 554.5535,
-      "Grade 4": 2127.1391,
+      "Grade 1": 1283.8038,
+      "Grade 2": 603.458,
+      "Grade 3": 555.3017,
+      "Grade 4": 2134.5955,
       "Golden Crown": 47.6273,
       "Rutab": 195.9112,
       "Dry": 68.9341,
       "Under Processing": 20.54,
       "Compost Waste": 110.5005,
-      "Production Waste": 91.0692,
+      "Production Waste": 93.8736,
       "Hashaf": 26.715
     },
     "order": [
